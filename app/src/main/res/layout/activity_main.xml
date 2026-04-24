@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:text="🎵 Playlist Manager"
+            android:textSize="24sp" android:textColor="#BB86FC"
+            android:textStyle="bold" android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <!-- ADD SONG -->
+        <TextView android:text="Add Song" android:textColor="#03DAC6"
+            android:textSize="16sp" android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etTitle" android:hint="Song Title"
+            android:textColorHint="#888" android:textColor="#FFF"
+            android:backgroundTint="#333"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etArtist" android:hint="Artist Name"
+            android:textColorHint="#888" android:textColor="#FFF"
+            android:backgroundTint="#333"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etDuration" android:hint="Duration (seconds)"
+            android:inputType="number" android:textColorHint="#888"
+            android:textColor="#FFF" android:backgroundTint="#333"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Button android:id="@+id/btnAdd" android:text="➕ Add Song"
+            android:backgroundTint="#BB86FC" android:textColor="#000"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <!-- REMOVE SONG -->
+        <TextView android:text="Remove Song" android:textColor="#03DAC6"
+            android:textSize="16sp" android:layout_marginTop="20dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etRemove" android:hint="Song Title to Remove"
+            android:textColorHint="#888" android:textColor="#FFF"
+            android:backgroundTint="#333"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Button android:id="@+id/btnRemove" android:text="🗑️ Remove Song"
+            android:backgroundTint="#CF6679" android:textColor="#FFF"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <!-- LIST -->
+        <Button android:id="@+id/btnList" android:text="📋 Show Playlist"
+            android:backgroundTint="#03DAC6" android:textColor="#000"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"/>
+        <Button android:id="@+id/btnUML"
+            android:text="📊 View UML Diagrams"
+            android:backgroundTint="#7C4DFF"
+            android:textColor="#FFF"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <!-- OUTPUT -->
+        <TextView android:id="@+id/tvOutput"
+            android:text="Your playlist will appear here..."
+            android:textColor="#E0E0E0" android:textSize="14sp"
+            android:layout_marginTop="20dp" android:lineSpacingMultiplier="1.5"
+            android:fontFamily="monospace"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>
